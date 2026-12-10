@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "exam-sentence-parser",
+  "version": "1.1.0",
+  "description": "按结构化句法体系拆解考研英语长难句，识别 S/V/O/C/A、从句类型、非谓语与特殊结构，逐条给出判断依据，支持多解并列与成分配色。",
+  "author": {
+    "name": "Yuan"
+  },
+  "license": "MIT",
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "考研长难句句法解析器",
+          "en": "Exam Long Sentence Parser"
+        },
+        "description": {
+          "zh": "拆解考研英语长难句，标注句子成分与从句类型，给出可核查的判断依据，支持多解并列输出。",
+          "en": "Break down English exam long sentences into S/V/O/C/A, identify clause types and non-finites, with step-by-step evidence."
+        }
+      }
+    }
+  }
+}
