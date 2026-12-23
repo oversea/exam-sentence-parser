@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "exam-sentence-parser",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "按结构化句法体系拆解考研英语长难句，识别 S/V/O/C/A、从句类型、非谓语与特殊结构，逐条给出判断依据，支持多解并列与成分配色。",
   "author": {
     "name": "Yuan"

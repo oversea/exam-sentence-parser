@@ -17,7 +17,7 @@ exam-sentence-parser/
 ├── .codebuddy-plugin/plugin.json    插件清单
 ├── skills/exam-sentence-parser/     技能正文与 references
 ├── ai.workbuddy/assets/icon.svg     图标
-├── dist/                            v1.1.0 发布包（plugin + skill）
+├── dist/                            v1.2.0 发布包（plugin + skill + 官方市场上传包）
 ├── platforms/doubao/                豆包智能体发布资产（设定描述 / 扣子知识库方案 / 发布说明）
 ├── CHANGELOG.md
 ├── LICENSE
@@ -43,7 +43,7 @@ python3 <WorkBuddy 安装目录>/plugins/workbuddy-builtin/skills/plugin-creator
 
 ### 方式二：只装 Skill
 
-取 `dist/exam-sentence-parser-skill-v1.1.0.zip`，解压到对应 Agent 的 `skills/` 目录。例如：
+取 `dist/exam-sentence-parser-skill-v1.2.0.zip`，解压到对应 Agent 的 `skills/` 目录。例如：
 
 - WorkBuddy：`~/.workbuddy/skills/`
 - OpenCode：`~/.opencode/skills/`
