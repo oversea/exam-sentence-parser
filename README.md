@@ -75,6 +75,18 @@ DeepSeek Harness / OpenCode 装完 Skill 后，新会话中说出触发语即可
 
 盲测三字段判分协议固定走 L3，不启用富文本，按其三字段协议输出。
 
+### DSH web 看到彩色卡片的前置条件
+
+DSH web 聊天区恒把 HTML 当字面文本，因此对话里固定走 L3（先整句 → 对齐表 → 图例 → 骨架）。要看到真实彩色卡片，需：① 安装 `dsh-markdown-render-plus`（`dsh plugin --profile web add dsh-markdown-render-plus`，允许 inline CSS）；② 轻触 `cordis.patch.yml` 触发热重载（或重启 web 端），插件面板显示「Markdown 渲染增强 · 启用」；③ 把 L1 彩色版保存为 `.md` 在**右侧文件预览**打开。详见 `skills/exam-sentence-parser/references/color_scheme.md` 第 7 节与 DSH 插件仓库 `oversea/dsh-exam-sentence-parser` 的 README。
+
+**L1 彩色显示示例**（支持 inline style 的预览中直接呈现）：
+
+原句：<span style="background-color:#FFF2B8;color:#1a1a1a;padding:2px 3px;border-radius:4px">I</span> <span style="background-color:#FFB0B0;color:#1a1a1a;padding:2px 3px;border-radius:4px">sent</span> <span style="background-color:#BFE3FF;color:#1a1a1a;padding:2px 3px;border-radius:4px">her</span> <span style="background-color:#BFE3FF;color:#1a1a1a;padding:2px 3px;border-radius:4px">a letter</span>.
+
+译文（同成分同色）：<span style="background-color:#FFF2B8;color:#1a1a1a;padding:2px 3px;border-radius:4px">我</span><span style="background-color:#FFB0B0;color:#1a1a1a;padding:2px 3px;border-radius:4px">寄了</span><span style="background-color:#BFE3FF;color:#1a1a1a;padding:2px 3px;border-radius:4px">一封信</span><span style="background-color:#BFE3FF;color:#1a1a1a;padding:2px 3px;border-radius:4px">给她</span>。
+
+图例（两句共用）：■ S 主语 #FFF2B8｜■ V 谓语 #FFB0B0｜■ O 宾语（IO/DO）#BFE3FF　**骨架**：SVOO
+
 ## 合规说明
 
 发布版重写了表达层，未收录原书中的逐字引文、行号、书名与人名；保留的是判定逻辑与方法本身。版权保护表达，不保护方法。
