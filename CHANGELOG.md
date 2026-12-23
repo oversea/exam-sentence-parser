@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0 修订补充 2（2026-12-23）
+
+- DSH 插件版改为即插即用：`dsh-markdown-render-plus` 作为 npm 依赖随插件自动安装并纳入 profile bundle；插件加载 Skill 时自动注入宿主能力声明，默认顺带写入 L1 彩色版 `.md`，无需用户提示或手动安装渲染插件。
+
 ## 1.2.0 修订补充（2026-12-23）
 
 - 两版 Skill 的 `references/color_scheme.md` 第 5 节能力探测与 `SKILL.md` 输出规则补充 DSH web 特则：聊天区固定过滤 inline HTML 走 L3；启用 `dsh-markdown-render-plus` 时可在 L3 回答后顺带给可保存的 L1 彩色版 `.md`，在右侧预览查看真实色块。

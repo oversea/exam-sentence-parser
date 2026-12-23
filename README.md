@@ -75,9 +75,9 @@ DeepSeek Harness / OpenCode 装完 Skill 后，新会话中说出触发语即可
 
 盲测三字段判分协议固定走 L3，不启用富文本，按其三字段协议输出。
 
-### DSH web 看到彩色卡片的前置条件
+### DSH web 彩色卡片（即插即用）
 
-DSH web 聊天区恒把 HTML 当字面文本，因此对话里固定走 L3（先整句 → 对齐表 → 图例 → 骨架）。要看到真实彩色卡片，需：① 安装 `dsh-markdown-render-plus`（`dsh plugin --profile web add dsh-markdown-render-plus`，允许 inline CSS）；② 轻触 `cordis.patch.yml` 触发热重载（或重启 web 端），插件面板显示「Markdown 渲染增强 · 启用」；③ 把 L1 彩色版保存为 `.md` 在**右侧文件预览**打开。详见 `skills/exam-sentence-parser/references/color_scheme.md` 第 7 节与 DSH 插件仓库 `oversea/dsh-exam-sentence-parser` 的 README。
+DSH web 聊天区恒把 HTML 当字面文本，因此对话里固定走 L3（先整句 → 对齐表 → 图例 → 骨架）。安装 DSH 插件 `oversea/dsh-exam-sentence-parser` 后彩色卡片即插即用：渲染插件 `dsh-markdown-render-plus` 已作为其 npm 依赖自动安装并启用，技能加载时自动注入宿主能力声明，分析后默认顺带写入 L1 彩色版 `.md`，在**右侧文件预览**打开即可看到真实色块，无需手动安装插件或额外提示。详见 `skills/exam-sentence-parser/references/color_scheme.md` 第 7 节与 DSH 插件仓库 README。
 
 **L1 彩色显示示例**（支持 inline style 的预览中直接呈现）：
 
